@@ -37,4 +37,4 @@ export default [
       'react/no-unescaped-entities': 'off', // add this line
     },
   },
-]
+];
